@@ -34,3 +34,115 @@
 🌐 Exploring React, Node.js, Express & MongoDB
 🚀 Building projects that solve real-world problems
 📚 Constantly learning, experimenting and improving
+
+I enjoy transforming ideas into practical software and exploring different areas of computer science through projects and hands-on learning.
+🧑‍💻 What I'm Currently Working On
+🌐 Full Stack Web Development
+⚛️ React & MERN Stack
+🐍 Python Development
+🤖 Exploring AI/ML applications
+🔐 Learning Cybersecurity & Ethical Hacking
+🚀 Building practical software projects
+🛠️ Tech Stack
+💻 Programming Languages
+�
+￼ 
+
+🌐 Web Development
+�
+￼ 
+
+🗄️ Databases
+�
+￼ 
+
+🔧 Tools & Platforms
+�
+￼ 
+
+🚀 Featured Projects
+�
+
+🎓 Mentor–Mentee Monitoring System
+A web-based mentoring platform designed to help mentors, mentees and psychologists manage academic progress, meetings and student support.
+Tech: Frappe Framework • Web Development • Database
+🖼️ Automated Poster Generation
+A web application focused on generating result/achievement posters automatically from structured student information.
+Tech: React • JavaScript • Web Development
+🌐 Full Stack Projects
+Exploring and building full-stack applications using modern frontend, backend and database technologies.
+Tech: MERN Stack • JavaScript • REST APIs
+�
+
+📚 Certifications & Learning
+�
+
+Certification / Learning
+Area
+Google Fundamentals of Digital Marketing
+Digital Marketing
+Cisco Academy Ethical Hacker
+Cybersecurity
+NPTEL Certification
+Technical / Academic
+Full Stack Development
+Web Development
+Python Development
+Programming
+�
+
+🔐 Areas of Interest
+�
+
+�
+￼ ￼ ￼ ￼ ￼
+�
+
+📊 GitHub Analytics
+�
+
+�
+￼
+�
+￼
+�
+
+�
+
+
+�
+
+�
+￼
+�
+
+📈 Contribution Activity
+�
+
+�
+￼
+�
+
+🐍 Contribution Snake
+�
+
+�
+￼
+�
+
+🌐 Connect With Me
+�
+
+�
+￼ 
+�
+￼ 
+�
+
+�
+
+💡 "Build. Break. Learn. Repeat."
+�
+￼
+�
+```
